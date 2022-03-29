@@ -10,7 +10,7 @@
 8.	Users should be able to join communities.
 9.	Users should be able to filter all communities by tags.
 10.	Members should be able to share posts to the community pages.
-11.	Members should be able to share comment to posts.
+11.	Members should be able to comment on posts.
 12.	Community owners should be able to edit posts and comments under the community.
 13.	Community owners should be able to delete posts and comments under the community.
 14.	Community owners should be able to mute members of the community.
